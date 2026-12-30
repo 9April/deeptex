@@ -40,6 +40,7 @@
     "crewneck-heavyweight-320gsm": 125,
     "tshirt-boxy-inverted-label-navy": 85,
     "half-zip-heritage-sweatshirt": 135,
+    "half-zip-heritage-sweatshirt-white": 135,
     "flag-colorblock-hoodie-navy": 155
   },
   "product_moqs": {
@@ -54,7 +55,8 @@
     "zip-hoodie-boxy-320gsm": 5,
     "crewneck-heavyweight-320gsm": 12,
     "tshirt-boxy-inverted-label-navy": 16,
-    "half-zip-heritage-sweatshirt": 8,
+    "half-zip-heritage-sweatshirt": 4,
+    "half-zip-heritage-sweatshirt-white": 4,
     "flag-colorblock-hoodie-navy": 4
   },
   "disabled_products": [

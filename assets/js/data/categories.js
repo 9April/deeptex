@@ -30,7 +30,7 @@ window.DEFAULT_STORE_CATEGORIES = [
     "description": "Half-Zip & Crewnecks minimalistes en molleton gratté premium 320 GSM.",
     "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
     "active": true,
-    "itemCount": 2
+    "itemCount": 3
   },
   {
     "id": "pants",

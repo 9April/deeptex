@@ -8,8 +8,8 @@
 window.DEFAULT_STORE_PRODUCTS = [
   {
     "id": "half-zip-heritage-sweatshirt",
-    "group": "seasonal-drop-02",
-    "name": "Half-Zip Sweatshirt Heritage 320 GSM – Édition Limitée",
+    "group": "seasonal-drop-02-halfzip",
+    "name": "Half-Zip Sweatshirt Heritage 320 GSM – Bleu Marine",
     "slug": "half-zip-heritage-sweatshirt",
     "category": "sweatshirts",
     "collections": [
@@ -25,12 +25,12 @@ window.DEFAULT_STORE_PRODUCTS = [
     "isBundle": false,
     "rating": 5,
     "reviewCount": 18,
-    "shortDescription": "Sweatshirt col montant demi-zippé brodé poitrine, confectionné dans un molleton 100% coton peigné lourd 320 GSM.",
-    "description": "Pièce phare du Drop 02 Seasonal Essentials. Ce sweatshirt Half-Zip marie élégance preppy et coupe streetwear structurée. Taillé dans un molleton lourd 320 GSM au toucher dense, il dispose d’un col cheminée montant, d’une fermeture demi-zip métallique brossé et d’une broderie poitrine haute définition. Disponible en Bleu Marine et Blanc Crème.",
+    "shortDescription": "Sweatshirt col montant demi-zippé brodé poitrine en Bleu Marine profond, molleton 100% coton peigné lourd 320 GSM.",
+    "description": "Pièce phare du Drop 02 Seasonal Essentials. Ce sweatshirt Half-Zip Bleu Marine marie élégance preppy et coupe streetwear structurée. Taillé dans un molleton lourd 320 GSM au toucher dense, il dispose d’un col cheminée montant, d’une fermeture demi-zip métallique brossé et d’une broderie poitrine blanche haute définition.",
     "details": [
       "Molleton lourd 100% coton peigné 320 GSM",
+      "Coloris Bleu Marine profond avec broderie poitrine contrastée",
       "Col montant structuré avec demi-zip métallique haute qualité",
-      "Broderie cavalière haute précision à la poitrine",
       "Poignets et ourlet en bord-côte renforcé anti-déformation",
       "Coupe moderne équilibrée (S, M, L, XL)",
       "Drop 02 — Seasonal Essentials en édition limitée"
@@ -46,14 +46,6 @@ window.DEFAULT_STORE_PRODUCTS = [
         "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
         "productId": "half-zip-heritage-sweatshirt",
         "linkUrl": "product.html?id=half-zip-heritage-sweatshirt&color=navy"
-      },
-      {
-        "name": "Blanc Crème",
-        "code": "white",
-        "hex": "#F5F4F0",
-        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
-        "productId": "half-zip-heritage-sweatshirt",
-        "linkUrl": "product.html?id=half-zip-heritage-sweatshirt&color=white"
       }
     ],
     "sizes": [
@@ -66,10 +58,6 @@ window.DEFAULT_STORE_PRODUCTS = [
       "navy": [
         "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
         "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-back.png"
-      ],
-      "white": [
-        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
-        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-back.png"
       ]
     },
     "variants": [
@@ -104,7 +92,75 @@ window.DEFAULT_STORE_PRODUCTS = [
         "sku": "HZ-NVY-XL",
         "stock": 8,
         "price": 379
-      },
+      }
+    ],
+    "tags": [
+      "half-zip",
+      "sweatshirt",
+      "col zippé",
+      "320 gsm",
+      "coton lourd",
+      "seasonal drop",
+      "drop 02",
+      "bleu marine",
+      "édition limitée"
+    ]
+  },
+  {
+    "id": "half-zip-heritage-sweatshirt-white",
+    "group": "seasonal-drop-02-halfzip",
+    "name": "Half-Zip Sweatshirt Heritage 320 GSM – Blanc Crème",
+    "slug": "half-zip-heritage-sweatshirt-white",
+    "category": "sweatshirts",
+    "collections": [
+      "seasonal-drop",
+      "new-arrivals",
+      "heavyweight-300"
+    ],
+    "price": 379,
+    "compareAtPrice": 469,
+    "isNew": true,
+    "isSale": false,
+    "isFeatured": true,
+    "isBundle": false,
+    "rating": 5,
+    "reviewCount": 16,
+    "shortDescription": "Sweatshirt col montant demi-zippé brodé poitrine en Blanc Crème lumineux, molleton 100% coton peigné lourd 320 GSM.",
+    "description": "Pièce incontournable du Drop 02 Seasonal Essentials. Ce sweatshirt Half-Zip Blanc Crème associe minimalisme chic et molleton dense 320 GSM. Équipé d’un col cheminée structuré, d’une fermeture demi-zip métallique brossé et d’une broderie poitrine bleu marine haute définition.",
+    "details": [
+      "Molleton lourd 100% coton peigné 320 GSM",
+      "Coloris Blanc Crème épuré avec broderie poitrine bleu marine",
+      "Col montant structuré avec demi-zip métallique haute qualité",
+      "Poignets et ourlet en bord-côte renforcé anti-déformation",
+      "Coupe moderne équilibrée (S, M, L, XL)",
+      "Drop 02 — Seasonal Essentials en édition limitée"
+    ],
+    "materials": "100% Coton peigné lourd – Molleton gratté 320 GSM",
+    "fit": "Coupe structurée légèrement décontractée. Prenez votre taille habituelle pour un tombé net et intemporel.",
+    "careInstructions": "Lavage en machine à 30°C sur l’envers, zip fermé. Séchage à l’air libre recommandé.",
+    "colors": [
+      {
+        "name": "Blanc Crème",
+        "code": "white",
+        "hex": "#F5F4F0",
+        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "productId": "half-zip-heritage-sweatshirt-white",
+        "linkUrl": "product.html?id=half-zip-heritage-sweatshirt-white&color=white"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": {
+      "white": [
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-back.png"
+      ]
+    },
+    "variants": [
       {
         "id": "hz-wht-s",
         "color": "white",
@@ -146,14 +202,14 @@ window.DEFAULT_STORE_PRODUCTS = [
       "coton lourd",
       "seasonal drop",
       "drop 02",
-      "bleu marine",
       "blanc crème",
+      "white",
       "édition limitée"
     ]
   },
   {
     "id": "flag-colorblock-hoodie-navy",
-    "group": "seasonal-drop-02",
+    "group": "seasonal-drop-02-hoodie",
     "name": "Hoodie Colorblock Flag Heavyweight 320 GSM – Édition Limitée",
     "slug": "flag-colorblock-hoodie-navy",
     "category": "hoodies",

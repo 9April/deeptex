@@ -148,7 +148,8 @@ window.WholesaleController = {
       "zip-hoodie-boxy-320gsm": 5,
       "crewneck-heavyweight-320gsm": 12,
       "tshirt-boxy-inverted-label-navy": 16,
-      "half-zip-heritage-sweatshirt": 8,
+      "half-zip-heritage-sweatshirt": 4,
+      "half-zip-heritage-sweatshirt-white": 4,
       "flag-colorblock-hoodie-navy": 4
     };
 
