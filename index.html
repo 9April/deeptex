@@ -13,7 +13,7 @@
   <!-- Core CSS -->
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
-  <link rel="stylesheet" href="assets/css/pages.css?v=4">
+  <link rel="stylesheet" href="assets/css/pages.css?v=5">
   <link rel="stylesheet" href="assets/css/animations.css">
 </head>
 <body>
@@ -28,19 +28,26 @@
     <section class="hero-section hero-slider" id="hero-slider" aria-label="Collections à la une">
       <div class="hero-slider-track">
         <!-- Slide 1: New Drop — Seasonal Essentials -->
-        <div class="hero-slide hero-slide--banner active" data-hero-slide="0">
-          <a href="collections.html?c=seasonal-drop" class="hero-banner-link" aria-label="Découvrir le Nouveau Drop — Seasonal Essentials">
-            <div class="hero-background">
-              <img src="assets/images/hero/hero-drop-seasonal.jpeg?v=1" alt="New Drop Seasonal Essentials — Half-Zip & Hoodie Colorblock" class="hero-bg-img hero-bg-img--editorial">
+        <div class="hero-slide hero-slide--drop active" data-hero-slide="0">
+          <div class="hero-background">
+            <img src="assets/images/hero/hero-drop-seasonal-bg.jpeg?v=1" alt="New Drop Seasonal Essentials — Half-Zip & Hoodie Colorblock" class="hero-bg-img hero-bg-img--editorial">
+            <div class="hero-drop-mobile-scrim"></div>
+          </div>
+          <div class="hero-drop-content container">
+            <span class="hero-drop-kicker">THE LATEST ARRIVALS</span>
+            <h1 class="hero-drop-title">NEW DROP</h1>
+            <p class="hero-drop-subtitle">SEASONAL ESSENTIALS</p>
+            <div class="hero-drop-actions">
+              <a href="collections.html?c=seasonal-drop" class="hero-drop-cta-btn">
+                <span>SHOP NOW</span>
+                <svg class="hero-drop-cta-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
             </div>
-            <!-- Mobile-only clean overlay so baked-in desktop typography is never duplicated on desktop -->
-            <div class="hero-mobile-drop-overlay">
-              <span class="hero-tagline">DROP 02 — NOUVELLE COLLECTION</span>
-              <h1 class="hero-title">NEW DROP</h1>
-              <p class="hero-description">Seasonal Essentials — Half-Zip &amp; Hoodie Heavyweight 320 GSM en édition limitée.</p>
-              <span class="btn btn-white btn-lg">SHOP NOW →</span>
-            </div>
-          </a>
+            <p class="hero-drop-footnote">LIMITED EDITION &bull; EXCLUSIVE DROP &bull; AVAILABLE NOW</p>
+          </div>
         </div>
 
         <!-- Slide 2: Drop 01 — Essential T-Shirts -->
