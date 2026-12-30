@@ -18,19 +18,19 @@ window.DEFAULT_STORE_CATEGORIES = [
     "id": "hoodies",
     "name": "Hoodies",
     "slug": "hoodies",
-    "description": "Sweats à capuche lourds 450 GSM, coupe boxy et finitions brutes.",
-    "image": "assets/images/categories/category-hoodies.jpg",
-    "active": false,
-    "itemCount": 1
+    "description": "Sweats à capuche lourds 320 GSM, coupe boxy et finitions premium.",
+    "image": "assets/images/products/hoodies/flag-colorblock-hoodie/navy-front.png",
+    "active": true,
+    "itemCount": 2
   },
   {
     "id": "sweatshirts",
     "name": "Sweatshirts",
     "slug": "sweatshirts",
-    "description": "Crewnecks minimalistes en molleton gratté premium.",
-    "image": "assets/images/lookbook/lookbook-male.jpg",
-    "active": false,
-    "itemCount": 1
+    "description": "Half-Zip & Crewnecks minimalistes en molleton gratté premium 320 GSM.",
+    "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
+    "active": true,
+    "itemCount": 2
   },
   {
     "id": "pants",
@@ -63,14 +63,29 @@ window.DEFAULT_STORE_CATEGORIES = [
 
 // Initialize STORE_CATEGORIES from localStorage if modified by Admin Dashboard
 (function() {
+  const defaults = window.DEFAULT_STORE_CATEGORIES || [];
   try {
     const saved = localStorage.getItem("atelier_categories_v1");
     if (saved) {
-      window.STORE_CATEGORIES = JSON.parse(saved);
-      return;
+      const parsed = JSON.parse(saved);
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        const reconciled = parsed.map(cat => {
+          const def = defaults.find(d => d.id === cat.id);
+          if (def && def.active && !cat.active) {
+            return { ...cat, active: true, itemCount: def.itemCount, image: def.image, description: def.description };
+          }
+          if (def && def.itemCount !== undefined && cat.itemCount < def.itemCount) {
+            return { ...cat, itemCount: def.itemCount };
+          }
+          return cat;
+        });
+        localStorage.setItem("atelier_categories_v1", JSON.stringify(reconciled));
+        window.STORE_CATEGORIES = reconciled;
+        return;
+      }
     }
   } catch (e) {
     console.warn("Could not load categories from localStorage:", e);
   }
-  window.STORE_CATEGORIES = window.DEFAULT_STORE_CATEGORIES;
+  window.STORE_CATEGORIES = defaults;
 })();

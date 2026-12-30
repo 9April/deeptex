@@ -1,5 +1,251 @@
 [
   {
+    "id": "half-zip-heritage-sweatshirt",
+    "group": "seasonal-drop-02",
+    "name": "Half-Zip Sweatshirt Heritage 320 GSM – Édition Limitée",
+    "slug": "half-zip-heritage-sweatshirt",
+    "category": "sweatshirts",
+    "collections": [
+      "seasonal-drop",
+      "new-arrivals",
+      "heavyweight-300"
+    ],
+    "price": 379,
+    "compareAtPrice": 469,
+    "isNew": true,
+    "isSale": false,
+    "isFeatured": true,
+    "isBundle": false,
+    "rating": 5,
+    "reviewCount": 18,
+    "shortDescription": "Sweatshirt col montant demi-zippé brodé poitrine, confectionné dans un molleton 100% coton peigné lourd 320 GSM.",
+    "description": "Pièce phare du Drop 02 Seasonal Essentials. Ce sweatshirt Half-Zip marie élégance preppy et coupe streetwear structurée. Taillé dans un molleton lourd 320 GSM au toucher dense, il dispose d’un col cheminée montant, d’une fermeture demi-zip métallique brossé et d’une broderie poitrine haute définition. Disponible en Bleu Marine et Blanc Crème.",
+    "details": [
+      "Molleton lourd 100% coton peigné 320 GSM",
+      "Col montant structuré avec demi-zip métallique haute qualité",
+      "Broderie cavalière haute précision à la poitrine",
+      "Poignets et ourlet en bord-côte renforcé anti-déformation",
+      "Coupe moderne équilibrée (S, M, L, XL)",
+      "Drop 02 — Seasonal Essentials en édition limitée"
+    ],
+    "materials": "100% Coton peigné lourd – Molleton gratté 320 GSM",
+    "fit": "Coupe structurée légèrement décontractée. Prenez votre taille habituelle pour un tombé net et intemporel.",
+    "careInstructions": "Lavage en machine à 30°C sur l’envers, zip fermé. Séchage à l’air libre recommandé.",
+    "colors": [
+      {
+        "name": "Bleu Marine",
+        "code": "navy",
+        "hex": "#1B2845",
+        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
+        "productId": "half-zip-heritage-sweatshirt",
+        "linkUrl": "product.html?id=half-zip-heritage-sweatshirt&color=navy"
+      },
+      {
+        "name": "Blanc Crème",
+        "code": "white",
+        "hex": "#F5F4F0",
+        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "productId": "half-zip-heritage-sweatshirt",
+        "linkUrl": "product.html?id=half-zip-heritage-sweatshirt&color=white"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": {
+      "navy": [
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-front.png",
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/navy-back.png"
+      ],
+      "white": [
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-back.png"
+      ]
+    },
+    "variants": [
+      {
+        "id": "hz-nvy-s",
+        "color": "navy",
+        "size": "S",
+        "sku": "HZ-NVY-S",
+        "stock": 8,
+        "price": 379
+      },
+      {
+        "id": "hz-nvy-m",
+        "color": "navy",
+        "size": "M",
+        "sku": "HZ-NVY-M",
+        "stock": 12,
+        "price": 379
+      },
+      {
+        "id": "hz-nvy-l",
+        "color": "navy",
+        "size": "L",
+        "sku": "HZ-NVY-L",
+        "stock": 12,
+        "price": 379
+      },
+      {
+        "id": "hz-nvy-xl",
+        "color": "navy",
+        "size": "XL",
+        "sku": "HZ-NVY-XL",
+        "stock": 8,
+        "price": 379
+      },
+      {
+        "id": "hz-wht-s",
+        "color": "white",
+        "size": "S",
+        "sku": "HZ-WHT-S",
+        "stock": 8,
+        "price": 379
+      },
+      {
+        "id": "hz-wht-m",
+        "color": "white",
+        "size": "M",
+        "sku": "HZ-WHT-M",
+        "stock": 10,
+        "price": 379
+      },
+      {
+        "id": "hz-wht-l",
+        "color": "white",
+        "size": "L",
+        "sku": "HZ-WHT-L",
+        "stock": 10,
+        "price": 379
+      },
+      {
+        "id": "hz-wht-xl",
+        "color": "white",
+        "size": "XL",
+        "sku": "HZ-WHT-XL",
+        "stock": 6,
+        "price": 379
+      }
+    ],
+    "tags": [
+      "half-zip",
+      "sweatshirt",
+      "col zippé",
+      "320 gsm",
+      "coton lourd",
+      "seasonal drop",
+      "drop 02",
+      "bleu marine",
+      "blanc crème",
+      "édition limitée"
+    ]
+  },
+  {
+    "id": "flag-colorblock-hoodie-navy",
+    "group": "seasonal-drop-02",
+    "name": "Hoodie Colorblock Flag Heavyweight 320 GSM – Édition Limitée",
+    "slug": "flag-colorblock-hoodie-navy",
+    "category": "hoodies",
+    "collections": [
+      "seasonal-drop",
+      "new-arrivals",
+      "heavyweight-300"
+    ],
+    "price": 429,
+    "compareAtPrice": 529,
+    "isNew": true,
+    "isSale": false,
+    "isFeatured": true,
+    "isBundle": false,
+    "rating": 5,
+    "reviewCount": 21,
+    "shortDescription": "Hoodie signature à empiècement colorblock bicolore devant et dos avec lettrage brodé ton sur ton, molleton dense 320 GSM.",
+    "description": "Issu du Drop 02 Seasonal Essentials, ce hoodie à capuche incarne le streetwear héritage revisité. Doté d’un large empiècement colorblock blanc et rouge sur une base bleu marine profonde, il se distingue par son lettrage brodé ton sur ton au dos, sa capuche doublée avec cordons plats à embouts mats et sa poche kangourou structurée.",
+    "details": [
+      "Molleton lourd 100% coton peigné 320 GSM",
+      "Empiècement colorblock bicolore cousu devant et dos",
+      "Broderie signature ton sur ton au dos",
+      "Capuche doublée structurée avec cordons assortis à embouts mats",
+      "Poche kangourou plaquée et finitions bord-côte haute tenue",
+      "Drop 02 — Seasonal Essentials en édition limitée"
+    ],
+    "materials": "100% Coton peigné lourd – Molleton gratté 320 GSM",
+    "fit": "Coupe droite légèrement boxy pour une silhouette contemporaine affirmée. Tailles disponibles : S, M, L, XL.",
+    "careInstructions": "Lavage en machine à 30°C sur l’envers. Ne pas utiliser de sèche-linge. Repassage doux sur l’envers.",
+    "colors": [
+      {
+        "name": "Bleu Marine",
+        "code": "navy",
+        "hex": "#1B2845",
+        "image": "assets/images/products/hoodies/flag-colorblock-hoodie/navy-front.png",
+        "productId": "flag-colorblock-hoodie-navy",
+        "linkUrl": "product.html?id=flag-colorblock-hoodie-navy&color=navy"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "images": {
+      "navy": [
+        "assets/images/products/hoodies/flag-colorblock-hoodie/navy-front.png",
+        "assets/images/products/hoodies/flag-colorblock-hoodie/navy-back.png"
+      ]
+    },
+    "variants": [
+      {
+        "id": "fh-nvy-s",
+        "color": "navy",
+        "size": "S",
+        "sku": "FH-NVY-S",
+        "stock": 6,
+        "price": 429
+      },
+      {
+        "id": "fh-nvy-m",
+        "color": "navy",
+        "size": "M",
+        "sku": "FH-NVY-M",
+        "stock": 10,
+        "price": 429
+      },
+      {
+        "id": "fh-nvy-l",
+        "color": "navy",
+        "size": "L",
+        "sku": "FH-NVY-L",
+        "stock": 10,
+        "price": 429
+      },
+      {
+        "id": "fh-nvy-xl",
+        "color": "navy",
+        "size": "XL",
+        "sku": "FH-NVY-XL",
+        "stock": 6,
+        "price": 429
+      }
+    ],
+    "tags": [
+      "hoodie",
+      "colorblock",
+      "flag",
+      "320 gsm",
+      "coton lourd",
+      "seasonal drop",
+      "drop 02",
+      "bleu marine",
+      "streetwear",
+      "édition limitée"
+    ]
+  },
+  {
     "id": "heritage-regular-tshirt-heather-grey",
     "group": "heritage-regular",
     "name": "T-Shirt Regular Heritage",

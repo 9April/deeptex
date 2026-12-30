@@ -147,7 +147,9 @@ window.WholesaleController = {
       "oversized-muscle-tee-180gsm": 6,
       "zip-hoodie-boxy-320gsm": 5,
       "crewneck-heavyweight-320gsm": 12,
-      "tshirt-boxy-inverted-label-navy": 16
+      "tshirt-boxy-inverted-label-navy": 16,
+      "half-zip-heritage-sweatshirt": 8,
+      "flag-colorblock-hoodie-navy": 4
     };
 
     container.innerHTML = `

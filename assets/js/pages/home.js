@@ -53,7 +53,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }).join('');
   }
 
-  // 5. Initialize Bundle Slider
+  // 5. Initialize Hero Header Slider & Bundle Slider
+  initHeroSlider();
   initBundleSlider();
 
   // 6. Newsletter form submission
@@ -86,6 +87,96 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+function initHeroSlider() {
+  const slider = document.getElementById("hero-slider");
+  if (!slider) return;
+
+  const slides = slider.querySelectorAll(".hero-slide");
+  const prevBtn = document.getElementById("hero-slider-prev");
+  const nextBtn = document.getElementById("hero-slider-next");
+  const dots = slider.querySelectorAll(".hero-slider-dot");
+
+  if (slides.length <= 1) return;
+
+  let currentIndex = 0;
+  let autoplayTimer = null;
+  const AUTOPLAY_MS = 6500;
+
+  function showSlide(index) {
+    currentIndex = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === currentIndex);
+    });
+    dots.forEach((dot, i) => {
+      const isActive = i === currentIndex;
+      dot.classList.toggle("active", isActive);
+      dot.setAttribute("aria-selected", isActive ? "true" : "false");
+    });
+  }
+
+  function startAutoplay() {
+    stopAutoplay();
+    autoplayTimer = setInterval(() => {
+      showSlide(currentIndex + 1);
+    }, AUTOPLAY_MS);
+  }
+
+  function stopAutoplay() {
+    if (autoplayTimer) {
+      clearInterval(autoplayTimer);
+      autoplayTimer = null;
+    }
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      showSlide(currentIndex - 1);
+      startAutoplay();
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      showSlide(currentIndex + 1);
+      startAutoplay();
+    });
+  }
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      showSlide(Number(dot.dataset.heroDot));
+      startAutoplay();
+    });
+  });
+
+  // Pause autoplay on hover
+  slider.addEventListener("mouseenter", stopAutoplay);
+  slider.addEventListener("mouseleave", startAutoplay);
+
+  // Touch swipe support for mobile
+  let touchStartX = 0;
+  slider.addEventListener("touchstart", (e) => {
+    touchStartX = e.changedTouches[0].screenX;
+    stopAutoplay();
+  }, { passive: true });
+
+  slider.addEventListener("touchend", (e) => {
+    const diff = e.changedTouches[0].screenX - touchStartX;
+    if (Math.abs(diff) > 50) {
+      showSlide(diff > 0 ? currentIndex - 1 : currentIndex + 1);
+    }
+    startAutoplay();
+  }, { passive: true });
+
+  startAutoplay();
+}
 
 function initBundleSlider() {
   const section = document.getElementById("bundle-slider-section");

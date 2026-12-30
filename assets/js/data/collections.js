@@ -5,6 +5,14 @@
 
 window.STORE_COLLECTIONS = [
   {
+    id: "seasonal-drop",
+    slug: "seasonal-drop",
+    title: "Drop 02 — Seasonal Essentials",
+    subtitle: "Nouveau drop exclusif : Half-Zip Sweatshirt & Hoodie Colorblock en coton lourd 320 GSM.",
+    banner: "assets/images/hero/hero-drop-seasonal.jpeg",
+    featured: true
+  },
+  {
     id: "packs-bundles",
     slug: "packs-bundles",
     title: "Offres Packs & Bundles",

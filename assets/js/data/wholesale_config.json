@@ -38,7 +38,9 @@
     "oversized-muscle-tee-180gsm": 68,
     "zip-hoodie-boxy-320gsm": 145,
     "crewneck-heavyweight-320gsm": 125,
-    "tshirt-boxy-inverted-label-navy": 85
+    "tshirt-boxy-inverted-label-navy": 85,
+    "half-zip-heritage-sweatshirt": 135,
+    "flag-colorblock-hoodie-navy": 155
   },
   "product_moqs": {
     "heritage-regular-tshirt-heather-grey": 32,
@@ -51,7 +53,9 @@
     "oversized-muscle-tee-180gsm": 6,
     "zip-hoodie-boxy-320gsm": 5,
     "crewneck-heavyweight-320gsm": 12,
-    "tshirt-boxy-inverted-label-navy": 16
+    "tshirt-boxy-inverted-label-navy": 16,
+    "half-zip-heritage-sweatshirt": 8,
+    "flag-colorblock-hoodie-navy": 4
   },
   "disabled_products": [
     "pack-trio-tshirts"
