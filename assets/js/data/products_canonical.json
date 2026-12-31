@@ -136,7 +136,7 @@
         "name": "Blanc Crème",
         "code": "white",
         "hex": "#F5F4F0",
-        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front-v2.png",
         "productId": "half-zip-heritage-sweatshirt-white",
         "linkUrl": "product.html?id=half-zip-heritage-sweatshirt-white&color=white"
       }
@@ -149,7 +149,7 @@
     ],
     "images": {
       "white": [
-        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front-v2.png",
         "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-back.png"
       ]
     },

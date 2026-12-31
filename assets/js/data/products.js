@@ -143,7 +143,7 @@ window.DEFAULT_STORE_PRODUCTS = [
         "name": "Blanc Crème",
         "code": "white",
         "hex": "#F5F4F0",
-        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "image": "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front-v2.png",
         "productId": "half-zip-heritage-sweatshirt-white",
         "linkUrl": "product.html?id=half-zip-heritage-sweatshirt-white&color=white"
       }
@@ -156,7 +156,7 @@ window.DEFAULT_STORE_PRODUCTS = [
     ],
     "images": {
       "white": [
-        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png",
+        "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front-v2.png",
         "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-back.png"
       ]
     },
@@ -2858,6 +2858,15 @@ window.PRODUCT_ALIASES = {
             });
 
             // Synchronize colorway primary thumbnail with gallery image 1
+            Object.keys(merged.images || {}).forEach(code => {
+              if (Array.isArray(merged.images[code])) {
+                merged.images[code] = merged.images[code].map(u =>
+                  u === "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front.png"
+                    ? "assets/images/products/sweatshirts/half-zip-heritage-sweatshirt/white-front-v2.png"
+                    : u
+                );
+              }
+            });
             mergedColors.forEach(c => {
               if (merged.images && merged.images[c.code] && merged.images[c.code].length > 0) {
                 c.image = merged.images[c.code][0];
